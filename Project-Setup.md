@@ -1,5 +1,3 @@
-# Project Setup
-
 To create an API project using express-oauth, there are few steps to follow:
 
 1. Download the Starter Kit
