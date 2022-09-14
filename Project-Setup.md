@@ -74,7 +74,7 @@ After that, we will need to generate Prisma Client by using this command:
 $ npx prisma generate
 ```
 
-### Authentication Configuration
+### OAuth 2.0 Configuration
 
 We are using OAuth 2.0 protocol and JWT (JSON Web Token) for authentication. Inside the `.env` file, we can configure how long the authentication tokens will expire:
 
